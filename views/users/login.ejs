@@ -1,0 +1,31 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="row">
+    <div class="col-6 offset-3">
+        <h3>Login For Nestify</h3>
+        <form method="POST" action="/login" novalidate class="needs-validation">
+            <div class="mb-2"> <!--margin-bSottom 3 -->
+                <label for="username" class="form-label">Username</label>
+                <input name="username" 
+                    type="text" 
+                    id="username"
+                    required 
+                    class="form-control"
+                />
+                <div class="invalid-feedback">Invalid Username</div>
+            </div>
+            <div class="mb-2">
+                <label for="password" class="form-label">Password</label>
+                <input name="password"  
+                    type="password"
+                    id="password"
+                    class="form-control"
+                    required
+                />
+            </div>
+            <br>
+            <button class="btn btn-success">Login</button>
+            <br><br>
+        </form>
+    </div>
+</div>
